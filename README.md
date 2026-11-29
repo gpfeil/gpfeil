@@ -15,6 +15,7 @@ Sociotechnical researcher and anthropologist in New York. I study how people, in
 | --- | --- |
 | [defining-intelligence-book](https://github.com/gpfeil/defining-intelligence-book) | Outline, literature review, annotated bibliography, and data for _Mass Intelligence_ |
 | [designing-for-learning](https://github.com/gpfeil/designing-for-learning) | Essays and a practical framework for AI in UX research and design |
+| [research-toolkit](https://github.com/gpfeil/research-toolkit) | Guides for rigorous, reproducible research with AI tools, starting with a private local research assistant |
 | [ux-case-studies](https://github.com/gpfeil/ux-case-studies) | Selected research case studies |
 | [dissertation-manuscript](https://github.com/gpfeil/dissertation-manuscript) | _Sarax and Sutura_, my University of Chicago dissertation (Saller Prize, 2020) |
 
